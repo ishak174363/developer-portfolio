@@ -48,14 +48,14 @@ function HangingIdBadge() {
       <div className="h-2 w-10 rounded-full border border-zinc-400/40 bg-zinc-700" />
 
       {/* 3D VIP Obsidian Metallic Engineer Pass */}
-      <div className="perspective-1400 -mt-0.5">
+      <div className="perspective-1400 -mt-0.5 w-full flex justify-center">
         <motion.div
           ref={cardRef}
           onMouseEnter={() => setHovered(true)}
           onMouseMove={handleMouseMove}
           onMouseLeave={handleMouseLeave}
           style={{ rotateX, rotateY }}
-          className="preserve-3d relative w-[305px] overflow-hidden rounded-[26px] border border-white/15 bg-gradient-to-b from-[#15151b] via-[#0d0d12] to-[#08080b] p-5 shadow-[0_30px_80px_rgba(0,0,0,0.85),0_0_40px_rgba(225,29,72,0.12)] transition-colors hover:border-rose-500/50 sm:w-[328px]"
+          className="preserve-3d relative w-full max-w-[310px] overflow-hidden rounded-[26px] border border-white/15 bg-gradient-to-b from-[#15151b] via-[#0d0d12] to-[#08080b] p-5 shadow-[0_30px_80px_rgba(0,0,0,0.85),0_0_40px_rgba(225,29,72,0.12)] transition-colors hover:border-rose-500/50 sm:w-[328px] sm:max-w-none"
         >
           {/* Specular Foil Glint */}
           <div

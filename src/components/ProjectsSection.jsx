@@ -231,15 +231,15 @@ export default function ProjectsSection() {
                 <ProjectCard key={project.index} project={project} idx={idx} featured />
               ))}
             </div>
-            <div className="grid gap-6 md:grid-cols-3">
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {bottomRow.map((project, idx) => (
                 <ProjectCard key={project.index} project={project} idx={idx + 2} />
               ))}
             </div>
           </div>
         ) : (
-          <div className="mt-10 overflow-hidden rounded-3xl border border-white/[0.08] bg-[#0e0e12]/70 px-4 py-10 sm:px-8">
-            <div className="perspective-1400 relative mx-auto flex h-[430px] max-w-2xl items-center justify-center">
+          <div className="mt-10 overflow-hidden rounded-3xl border border-white/[0.08] bg-[#0e0e12]/70 px-4 py-8 sm:px-8 sm:py-10">
+            <div className="perspective-1400 relative mx-auto flex h-[500px] max-w-2xl items-center justify-center sm:h-[450px]">
               {PROJECTS.map((project, idx) => {
                 const offset = (idx - activeIndex + PROJECTS.length) % PROJECTS.length;
                 const translateZ = -offset * 90;

@@ -82,7 +82,7 @@ export default function ContactSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.45 }}
-            className="spotlight-card flex flex-col justify-between rounded-3xl border border-white/[0.08] bg-[#0e0e12]/95 p-6 backdrop-blur-xl sm:p-8 lg:col-span-5"
+            className="spotlight-card flex min-w-0 flex-col justify-between rounded-3xl border border-white/[0.08] bg-[#0e0e12]/95 p-5 backdrop-blur-xl sm:p-8 lg:col-span-5"
           >
             <div>
               <h3 className="font-heading text-2xl font-bold text-white">
@@ -128,15 +128,15 @@ export default function ContactSection() {
                 </div>
 
                 <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/[0.08] bg-[#060608] p-4">
-                  <a href={`mailto:${PROFILE.email}`} className="flex items-center gap-3.5">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-rose-500/10 text-rose-400">
+                  <a href={`mailto:${PROFILE.email}`} className="flex min-w-0 flex-1 items-center gap-3.5">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-rose-500/10 text-rose-400">
                       <Mail className="h-5 w-5" />
                     </span>
-                    <div>
+                    <div className="min-w-0">
                       <div className="font-mono-tech text-[10px] tracking-[0.16em] text-rose-400 uppercase">
                         EMAIL
                       </div>
-                      <div className="font-heading text-sm font-semibold text-white">
+                      <div className="truncate font-heading text-sm font-semibold text-white">
                         {PROFILE.email}
                       </div>
                     </div>
@@ -221,7 +221,7 @@ export default function ContactSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.45, delay: 0.06 }}
-            className="spotlight-card flex flex-col justify-between rounded-3xl border border-white/[0.08] bg-[#0e0e12]/95 p-6 backdrop-blur-xl sm:p-8 lg:col-span-7"
+            className="spotlight-card flex min-w-0 flex-col justify-between rounded-3xl border border-white/[0.08] bg-[#0e0e12]/95 p-5 backdrop-blur-xl sm:p-8 lg:col-span-7"
           >
             <div>
               <div className="flex items-center justify-between border-b border-white/[0.08] pb-4">

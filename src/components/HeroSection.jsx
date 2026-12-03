@@ -206,8 +206,8 @@ export default function HeroSection() {
                 </div>
 
                 {/* Floating Glass Identity Card */}
-                <div className="absolute right-4 bottom-4 left-4 rounded-2xl border border-white/12 bg-[#09090d]/85 p-4 backdrop-blur-xl">
-                  <div className="flex items-center justify-between gap-3">
+                <div className="absolute right-3 bottom-3 left-3 rounded-2xl border border-white/12 bg-[#09090d]/85 p-3.5 backdrop-blur-xl sm:right-4 sm:bottom-4 sm:left-4 sm:p-4">
+                  <div className="flex flex-wrap items-center justify-between gap-2 sm:gap-3">
                     <div>
                       <div className="font-display text-base font-bold text-white">
                         {PROFILE.fullName}
