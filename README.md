@@ -11,7 +11,7 @@ Personal developer portfolio of **Ishak Sheikh** showcasing Python, Django, Djan
 - **Featured Projects Showcase:** Interactive **Grid View** and **3D Deck** modes with bespoke previews for AI/LLM, Django REST, Telegram bot, and full-stack cloud projects.
 - **About & 3D Engineer Pass:** Education (`MIT` at IIT, Jahangirnagar University & `B.Sc. CSE` at Faridpur Engineering College), core stack overview, and an interactive hover-tilt 3D ID pass.
 - **Services & Technical Stack:** Expandable service architecture accordion and categorized capability matrix.
-- **Direct Contact & Live JSON Dispatch:** Real-time `payload_preview.json` composer routing directly to **WhatsApp** or **Email**, alongside GitHub, LinkedIn, and Instagram links.
+- **Direct Contact & Socials:** One-click copy & direct composer routing to **WhatsApp** or **Email**, alongside GitHub, LinkedIn, and Instagram links.
 
 ## Run Locally
 ```bash

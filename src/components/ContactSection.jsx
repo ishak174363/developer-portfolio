@@ -46,18 +46,6 @@ export default function ContactSection() {
     `Portfolio Inquiry from ${name.trim() || 'Client'}`,
   )}&body=${encodeURIComponent(buildMessageBody())}`;
 
-  const previewPayload = JSON.stringify(
-    {
-      recipient: 'Ishak Sheikh',
-      channel: 'whatsapp_preferred',
-      sender: name.trim() || 'guest_client',
-      contact: contact.trim() || 'you@company.com',
-      message: message.trim() || 'Discuss Django API / AI integration...',
-    },
-    null,
-    2,
-  );
-
   return (
     <section id="contact" className="relative z-10 pt-20 pb-16 sm:pt-24">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
@@ -155,6 +143,27 @@ export default function ContactSection() {
                   </button>
                 </div>
 
+                <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/[0.08] bg-[#060608] p-4">
+                  <a
+                    href={PROFILE.instagram}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex min-w-0 flex-1 items-center gap-3.5"
+                  >
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-rose-500/10 text-rose-400">
+                      <InstagramIcon className="h-5 w-5" />
+                    </span>
+                    <div className="min-w-0">
+                      <div className="font-mono-tech text-[10px] tracking-[0.16em] text-rose-400 uppercase">
+                        INSTAGRAM
+                      </div>
+                      <div className="truncate font-heading text-sm font-semibold text-white">
+                        {PROFILE.instagramHandle}
+                      </div>
+                    </div>
+                  </a>
+                </div>
+
                 <div className="flex items-center gap-3.5 rounded-2xl border border-white/[0.08] bg-[#060608] p-4">
                   <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/[0.04] text-rose-400">
                     <MapPin className="h-5 w-5" />
@@ -168,17 +177,6 @@ export default function ContactSection() {
                     </div>
                   </div>
                 </div>
-              </div>
-
-              {/* Live JSON Payload Terminal Preview */}
-              <div className="mt-5 overflow-hidden rounded-2xl border border-white/[0.08] bg-[#060608]">
-                <div className="flex items-center justify-between border-b border-white/[0.06] px-4 py-2 font-mono-tech text-[10px] text-zinc-500">
-                  <span>// payload_preview.json</span>
-                  <span className="text-rose-400">LIVE</span>
-                </div>
-                <pre className="overflow-x-auto p-4 font-mono-tech text-[11px] leading-relaxed text-zinc-300">
-                  {previewPayload}
-                </pre>
               </div>
             </div>
 
@@ -208,7 +206,7 @@ export default function ContactSection() {
                 className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#060608] px-4 py-2 font-mono-tech text-xs text-zinc-200 transition-colors hover:border-rose-500/50 hover:text-rose-300"
               >
                 <InstagramIcon className="h-4 w-4 text-rose-400" />
-                {PROFILE.instagramHandle}
+                Instagram
               </a>
             </div>
           </motion.div>
@@ -230,7 +228,7 @@ export default function ContactSection() {
                     DIRECT MESSAGE COMPOSER
                   </div>
                   <p className="mt-1 text-xs text-zinc-400">
-                    Compose your inquiry and watch the JSON dispatch update in real time.
+                    Compose your inquiry and send directly via WhatsApp or Email.
                   </p>
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 font-mono-tech text-[10px] text-emerald-300">
